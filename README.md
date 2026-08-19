@@ -11,11 +11,6 @@ A simple and clean **Alarm Clock** application built with Python and Tkinter.
 * 🎨 Simple dark-themed GUI
 * ⚠️ Basic input validation
 
-## Run
-
-```bash
-python Alarm-clock.py
-```
 
 ## Requirements
 
